@@ -1,4 +1,6 @@
+[Lobby](https://github.com/Bimmr/McInfected/wiki/Signs#lobby)|[Command](https://github.com/Bimmr/McInfected/wiki/Signs#command)
 
+***
 
 # Lobby
 Lobby signs are used so players are able to see the lobby's info before joining, and they are even coded so that if a player clicks on the sign, they'll be automatically added the the lobby.
