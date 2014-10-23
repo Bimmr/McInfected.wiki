@@ -90,8 +90,76 @@ Kits are almost all the way configurable.
 When you go to create a kit you can pretty much just copy and paste a pre-existing kit, then just edit the values, just make sure you put the kit in the right group!
 
 ### Settings
+Settings by default are global, but with a little copy and paste, then can be set per lobby.
+
+![Like this](http://i.imgur.com/4F9dZRT.png)
 
 
+The default config is as follows
+
+```YAML
+# default Config.yml - Last Edited in v0.0.9
+# +-------------------------------------------------------------------------------------------+
+# | For help with codes please look here: https://github.com/Bimmr/McInfected/wiki/Item-Codes |
+# +-------------------------------------------------------------------------------------------+
+# MySQL support
+MySQL:
+  Enable: false
+  Host: 127.0.0.1
+  Port: 3306
+  Database: minecraft
+  Username: user
+  Password: pass
+# What should we do when we check for an update?
+Updates:
+  Check: true
+  Download: false
+# What style of GUI did you want(Glass/Piston)
+GUI Style: piston
+# What commands are allowed in the lobby besides infected commands?
+Allowed Commands:
+- /tell
+- /helpop
+# How much score gets added/removed when certain events happen
+Score System:
+  Kill: 10
+  Death: -1
+  Surviving: 5
+  Infecting: 5
+  Win: 15
+  Loose: -1
+  GameEnd: 5
+Global:
+  Time:
+# How long is each game state? (Seconds)
+    Voting: 20
+    Infecting: 20
+    Game: 300
+  Game:
+# What percent of the in game players will become alpha zombies?
+    Alpha Percent: 0.25
+# How many players are needed in the lobby before it auto starts?
+    Auto Start: 2
+# How many players are allowed to be in a single lobby?
+    Max Players: 20
+    Players:
+# Once a game has started, are players still allowed to join?
+      Allowed To Join Started Games: true
+# Should the players be able to loose hunger in game?
+      Allowed To Loose Hunger: false
+      Misc:
+# Are mobs allowed to target players in game?
+        Mobs Can Target Players: false
+# After winning a game (Human Survivors or Alpha Zombies) What rewards do they get
+      Rewards:
+      - $10
+      - id:260 name:&2&lApple_Of_The_Zombies
+# Is the user allowed to break blocks? And if so what type?
+      Blocks:
+        Can Break: false
+        Allowed Blocks:
+        - id:wool data:15
+```
 ***
 ## Misc
 
