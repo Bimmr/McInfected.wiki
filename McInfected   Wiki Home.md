@@ -40,15 +40,15 @@ Note: If a color code is used in the same message as a format code, make sure th
 	&e      Yellow
 	&f      White
 	
-        &k      Obfuscated
+	&k      Obfuscated
 	&l      Bold
 	&m      Strikethrough
 	&n      Underline
 	&o      Italic
 	&r      Reset
 
-        &x      Random Color
-        &y      Random Format
+	&x      Random Color
+	&y      Random Format
 ***
 
 ## ░ Setup
