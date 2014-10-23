@@ -10,7 +10,7 @@ This wiki is still a major work in progress, but I should finish it some time...
 * [Settings]
 
 ### Misc
-* [Items]
+* [Items](https://github.com/Bimmr/McInfected/wiki#items)
 * [Potions]
 
 ***
@@ -59,4 +59,46 @@ Note: I know the plural of Lobby is Lobbies, but I started coding them as "Lobby
 ### Items
 If you don't know the item name/id of the item you want, I would recommend checking out <http://minecraft-ids.grahamedgecombe.com/> as they have an awesome page that shows all of minecraft's items
 
+For the people who already have items on their server they want to use, they can always use McInfected's Item code command and see the item. **/McInfected Admin ItemCode**
+
 I think that the way McInfected handles items is a cool approach because it allows full customization to each and every item. Below is how McInfected creates the Items.
+
+**Item Type**
+    id:<Item Id or Name>
+    item:<Item Id or Name>
+
+**Item Durability/Data**
+    data:<Item Durability>
+    
+**Amount**
+    amount:<Amount>
+    quantity:<Amount>
+    
+**Enchantments**
+    enchant:<Enchantment Id or Name> <--- Not putting an enchant levels means level 1
+    enchantment:<Enchantment Id or Name>-<Enchantment Level>
+    
+**Item Name**
+    name:<Item Name>
+    title:<Item Name>
+    
+**Lore**
+    lore:<Line_1|Line_2>
+
+**Skull Heads**
+    owner:<Player Name> <--- Used on Skulls
+    player:<Player Name>
+    
+**Leather Colors**
+    color:<red>,<green>,<blue> - Used on Leather Armor(http://www.colorschemer.com/online.html)
+    colour:<red>,<green>,<blue> - Used on Leather Armor(http://www.colorschemer.com/online.html)
+    
+**Custom Potions**
+    potion:<potion type>,<duration>,<amplifier>
+    
+**Misc**
+    splash:true       <--- Will turn the potion into a splash potion
+    glow:true         <--- Will make the item glow without any enchantments
+
+**CrackShot**
+    gun:<Gun name>
