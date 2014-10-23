@@ -56,6 +56,14 @@ Note: If a color code is used in the same message as a format code, make sure th
 ### Lobbys
 Note: I know the plural of Lobby is Lobbies, but I started coding them as "Lobbys" instead of "Lobbies" and it's to late to go back now!
 
+When creating a lobby, you can either create one with the command **/McInfected Setup Lobby CreateLobby** or you can navigate through the setup command menu and click on "Create Lobby"
+
+After that, it'll prompt you for a Lobby name.
+
+![Prompt](http://prntscr.com/4z1nzx)
+
+Just enter the name of the wanted lobby, and there you go! Now you just have to add some arenas!
+
 ***
 ## Misc
 
