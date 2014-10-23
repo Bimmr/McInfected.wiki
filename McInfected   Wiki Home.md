@@ -7,9 +7,9 @@ This wiki is still a major work in progress, but I should finish it some time...
 * [Lobbys](https://github.com/Bimmr/McInfected/wiki#lobbys)
 
 ***
-# ░Basics
+## ░Basics
 
-## Color Codes
+### Color Codes
 All messages in Infected support color codes. The way you use these color codes are by typing &<?> and then you replace the <?> with the color code you want.
 
 Note: If a color code is used in the same message as a format code, make sure the color code goes first to get the wanted effect.
@@ -41,7 +41,7 @@ Note: If a color code is used in the same message as a format code, make sure th
 
 ***
 
-# ░Setup
+## ░Setup
 
-## Lobbys
+### Lobbys
 Note: I know the plural of Lobby is Lobbies, but I started coding them as "Lobbys" instead of "Lobbies" and it's to late to go back now!
