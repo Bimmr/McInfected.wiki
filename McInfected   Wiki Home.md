@@ -11,7 +11,7 @@ This wiki is still a major work in progress, but I should finish it some time...
 
 ### Misc
 * [Items](https://github.com/Bimmr/McInfected/wiki/McInfected---Wiki-Home#items)
-* [Potions]
+* [Potions](https://github.com/Bimmr/McInfected/wiki/McInfected---Wiki-Home#potions)
 
 ***
 ## ░ Basics
