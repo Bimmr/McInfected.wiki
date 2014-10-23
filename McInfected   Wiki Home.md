@@ -142,14 +142,14 @@ Global:
     Auto Start: 2
 # How many players are allowed to be in a single lobby?
     Max Players: 20
-    Players:
+  Players:
 # Once a game has started, are players still allowed to join?
-      Allowed To Join Started Games: true
+    Allowed To Join Started Games: true
 # Should the players be able to loose hunger in game?
-      Allowed To Loose Hunger: false
-    Misc:
+    Allowed To Loose Hunger: false
+  Misc:
 # Are mobs allowed to target players in game?
-      Mobs Can Target Players: false
+    Mobs Can Target Players: false
 # After winning a game (Human Survivors or Alpha Zombies) What rewards do they get
   Rewards:
   - $10
