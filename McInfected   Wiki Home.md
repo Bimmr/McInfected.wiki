@@ -147,18 +147,18 @@ Global:
       Allowed To Join Started Games: true
 # Should the players be able to loose hunger in game?
       Allowed To Loose Hunger: false
-      Misc:
+    Misc:
 # Are mobs allowed to target players in game?
-        Mobs Can Target Players: false
+      Mobs Can Target Players: false
 # After winning a game (Human Survivors or Alpha Zombies) What rewards do they get
-      Rewards:
-      - $10
-      - id:260 name:&2&lApple_Of_The_Zombies
+  Rewards:
+  - $10
+  - id:260 name:&2&lApple_Of_The_Zombies
 # Is the user allowed to break blocks? And if so what type?
-      Blocks:
-        Can Break: false
-        Allowed Blocks:
-        - id:wool data:15
+  Blocks:
+    Can Break: false
+    Allowed Blocks:
+    - id:wool data:15
 ```
 ***
 ## Misc
