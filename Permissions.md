@@ -3,11 +3,13 @@
 * McInfected.Vote.x4
 * McInfected.Vote.x3
 * McInfected.Vote.x2
+
 **The same thing is allowed with human lives**
 * McInfected.Lives.x5
 * McInfected.Lives.x4
 * McInfected.Lives.x3
 * McInfected.Lives.x2
+
 **And yet again; with scores**
 * McInfected.Score.x5
 * McInfected.Score.x4
