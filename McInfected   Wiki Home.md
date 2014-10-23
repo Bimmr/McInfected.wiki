@@ -125,7 +125,6 @@ I think that the way McInfected handles items is a cool approach because it allo
     gun:<Gun name>
 
 ### Potions
-# Potion Codes
 If you don't know the exact potion name, or the exact potion id, make sure to check out <http://minecraft.gamepedia.com/Status_effect#List_of_effects> for all the potion effects in minecraft.
 
 **Potion**
