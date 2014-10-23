@@ -1,7 +1,8 @@
 This wiki is still a major work in progress, but I should finish it some time...
 # ░ Table of Contents
 ###  Basics
-*  [Color Codes](https://github.com/Bimmr/McInfected/wiki/McInfected---Wiki-Home#color-codes)
+* [What is McInfected]()
+* [Color Codes](https://github.com/Bimmr/McInfected/wiki/McInfected---Wiki-Home#color-codes)
 
 ###  Setup
 * [Lobbys](https://github.com/Bimmr/McInfected/wiki/McInfected---Wiki-Home#lobbys)
@@ -15,6 +16,9 @@ This wiki is still a major work in progress, but I should finish it some time...
 
 ***
 ## ░ Basics
+
+### What Is McInfected
+McInfected is a popular game mode from Call of Duty's Modern Warfare 3. This plugin tries its' best to replicate that gamemode and turn it into a Minecraft minigame. The objective of this game for humans is to simply outlast and fight the zombies. But you only have one life. Once you get bitten, then you turn into a zombie and are forced to infect the ones who were once your allies and friends. Humans. If you happen to get caught by the horde, your objective as a zombie is to infect all the humans before the timer is up. 
 
 ### Color Codes
 All messages in Infected support color codes. The way you use these color codes are by typing &<?> and then you replace the <?> with the color code you want.
