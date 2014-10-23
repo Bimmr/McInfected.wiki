@@ -5,9 +5,9 @@ This wiki is still a major work in progress, but I should finish it some time...
 
 ###  Setup
 * [Lobbys](https://github.com/Bimmr/McInfected/wiki/McInfected---Wiki-Home#lobbys)
-* [Arenas]
-* [Kits]
-* [Settings]
+* [Arenas](https://github.com/Bimmr/McInfected/wiki/McInfected---Wiki-Home#arenas)
+* [Kits](https://github.com/Bimmr/McInfected/wiki/McInfected---Wiki-Home#kits)
+* [Settings](https://github.com/Bimmr/McInfected/wiki/McInfected---Wiki-Home#settings)
 
 ### Misc
 * [Items](https://github.com/Bimmr/McInfected/wiki/McInfected---Wiki-Home#items)
@@ -54,15 +54,43 @@ Note: If a color code is used in the same message as a format code, make sure th
 ## ░ Setup
 
 ### Lobbys
-Note: I know the plural of Lobby is Lobbies, but I started coding them as "Lobbys" instead of "Lobbies" and it's to late to go back now!
+Note: _I know the plural of Lobby is Lobbies, but I started coding them as "Lobbys" instead of "Lobbies" and it's to late to go back now!_
 
 When creating a lobby, you can either create one with the command **/McInfected Setup Lobby CreateLobby** or you can navigate through the setup command menu and click on "Create Lobby"
 
 After that, it'll prompt you for a Lobby name.
 
-![Prompt](http://prntscr.com/4z1nzx)
+![Prompt](http://i.imgur.com/kOsrqJs.png)
 
-Just enter the name of the wanted lobby, and there you go! Now you just have to add some arenas!
+Just enter the name of the wanted lobby.
+When the lobby gets created, it will set the lobby's location to where you are currently standing.
+To change this either navigate through the setup command menu, and click Locations, or type **/McInfected Setup Lobby <LobbyName> Location Set**
+
+Using **/McInfeted Setup Lobby <LobbyName> will show all the different ways to modify/configure this lobby.
+
+Now you just need to setup some Arenas
+
+### Arenas
+
+To create an arena, you can either use the command **/McInfected Setup Lobby <LobbyName> Arenas CreateArena** or navigate through the command menu and click Create Arena.
+
+After that it'll prompt you to enter the Arena's name
+![Prompt](http://i.imgur.com/HoyxcXv.png)
+
+Once this is created, you're going to want to add some spawns, to do that you can either navigate through the setup menu and set the spawn, or type **/McInfected Seup Lobby <LobbyName> Arenas <ArenaName> Global Edit Set**
+
+Then you're ready to start playing!
+
+### Kits
+
+Kits are one of my favourite things in McInfected. Just the thought that everyone can be playing with different equipment keeps the game fresh and exciting.
+Kits are almost all the way configurable.
+![Zombie Kit](http://i.imgur.com/WvtruMM.png)
+
+When you go to create a kit you can pretty much just copy and paste a pre-existing kit, then just edit the values, just make sure you put the kit in the right group!
+
+### Settings
+
 
 ***
 ## Misc
