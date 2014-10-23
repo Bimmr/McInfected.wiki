@@ -1,16 +1,16 @@
 This wiki is still a major work in progress, but I should finish it some time...
 # ░ Table of Contents
 ###  Basics
-*  [Color Codes](https://github.com/Bimmr/McInfected/wiki#color-codes)
+*  [Color Codes](https://github.com/Bimmr/McInfected/wiki/McInfected---Wiki-Home#color-codes)
 
 ###  Setup
-* [Lobbys](https://github.com/Bimmr/McInfected/wiki#lobbys)
+* [Lobbys](https://github.com/Bimmr/McInfected/wiki/McInfected---Wiki-Home#lobbys)
 * [Arenas]
 * [Kits]
 * [Settings]
 
 ### Misc
-* [Items](https://github.com/Bimmr/McInfected/wiki#items)
+* [Items](https://github.com/Bimmr/McInfected/wiki/McInfected---Wiki-Home#items)
 * [Potions]
 
 ***
@@ -64,41 +64,63 @@ For the people who already have items on their server they want to use, they can
 I think that the way McInfected handles items is a cool approach because it allows full customization to each and every item. Below is how McInfected creates the Items.
 
 **Item Type**
+
     id:<Item Id or Name>
     item:<Item Id or Name>
 
+
 **Item Durability/Data**
+
     data:<Item Durability>
     
+
 **Amount**
+
     amount:<Amount>
     quantity:<Amount>
     
+
 **Enchantments**
+
     enchant:<Enchantment Id or Name> <--- Not putting an enchant levels means level 1
     enchantment:<Enchantment Id or Name>-<Enchantment Level>
     
+
 **Item Name**
+
     name:<Item Name>
     title:<Item Name>
     
+
 **Lore**
+
     lore:<Line_1|Line_2>
 
+
 **Skull Heads**
+
     owner:<Player Name> <--- Used on Skulls
     player:<Player Name>
     
+
 **Leather Colors**
+
     color:<red>,<green>,<blue> - Used on Leather Armor(http://www.colorschemer.com/online.html)
     colour:<red>,<green>,<blue> - Used on Leather Armor(http://www.colorschemer.com/online.html)
     
+
 **Custom Potions**
+
     potion:<potion type>,<duration>,<amplifier>
     
+
 **Misc**
+
     splash:true       <--- Will turn the potion into a splash potion
     glow:true         <--- Will make the item glow without any enchantments
 
+
 **CrackShot**
+
     gun:<Gun name>
+
