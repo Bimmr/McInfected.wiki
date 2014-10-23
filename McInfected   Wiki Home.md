@@ -5,6 +5,13 @@ This wiki is still a major work in progress, but I should finish it some time...
 
 ###  Setup
 * [Lobbys](https://github.com/Bimmr/McInfected/wiki#lobbys)
+* [Arenas]
+* [Kits]
+* [Settings]
+
+### Misc
+* [Items]
+* [Potions]
 
 ***
 ## ░ Basics
@@ -45,3 +52,11 @@ Note: If a color code is used in the same message as a format code, make sure th
 
 ### Lobbys
 Note: I know the plural of Lobby is Lobbies, but I started coding them as "Lobbys" instead of "Lobbies" and it's to late to go back now!
+
+***
+## Misc
+
+### Items
+If you don't know the item name/id of the item you want, I would recommend checking out <http://minecraft-ids.grahamedgecombe.com/> as they have an awesome page that shows all of minecraft's items
+
+I think that the way McInfected handles items is a cool approach because it allows full customization to each and every item. Below is how McInfected creates the Items.
