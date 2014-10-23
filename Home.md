@@ -1,1 +1,1 @@
-[Open The Wiki](https://github.com/Bimmr/McInfected/wiki/McInfected---Wiki-Home)
+# [Open The Wiki](https://github.com/Bimmr/McInfected/wiki/McInfected---Wiki-Home)
