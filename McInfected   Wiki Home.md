@@ -1,7 +1,7 @@
 This wiki is still a major work in progress, but I should finish it some time...
 # ░ Table of Contents
 ###  Basics
-* [What is McInfected]()
+* [What is McInfected](https://github.com/Bimmr/McInfected/wiki/McInfected---Wiki-Home#what-is-mcinfected)
 * [Color Codes](https://github.com/Bimmr/McInfected/wiki/McInfected---Wiki-Home#color-codes)
 
 ###  Setup
