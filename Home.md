@@ -2,6 +2,7 @@ This wiki is still a major work in progress, but I should finish it some time...
 # Table of Contents
 ##  Basics
 *  [Color Codes](https://github.com/Bimmr/McInfected/wiki#color-codes)
+
 ##  Setup
 * [Lobbys](https://github.com/Bimmr/McInfected/wiki#lobbys)
 
