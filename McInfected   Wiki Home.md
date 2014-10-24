@@ -168,7 +168,9 @@ Global:
 ## Misc
 
 ### Items
-If you don't know the item name/id of the item you want, I would recommend checking out <http://minecraft-ids.grahamedgecombe.com/> as they have an awesome page that shows all of minecraft's items
+If you don't know the item name/id of the item you want, I would recommend checking out <http://minecraft-ids.grahamedgecombe.com/> as they have an awesome page that shows all of Minecraft's items
+
+If you don't know the enchantment name/id of the enchantment you want, I would recommend checking out <http://minecraft.gamepedia.com/Enchanting#Enchantments> as they have an awesome page that shows all of Minecraft's enchantments.
 
 For the people who already have items on their server they want to use, they can always use McInfected's Item code command and see the item. **/McInfected Admin ItemCode**
 
