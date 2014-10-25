@@ -3,6 +3,7 @@ This wiki is still a major work in progress, but I should finish it some time...
 ###  Basics
 * [What is McInfected](https://github.com/Bimmr/McInfected/wiki/McInfected---Wiki-Home#what-is-mcinfected)
 * [Color Codes](https://github.com/Bimmr/McInfected/wiki/McInfected---Wiki-Home#color-codes)
+* [Plugin Stopped Working]()
 
 ###  Setup
 * [Lobbys](https://github.com/Bimmr/McInfected/wiki/McInfected---Wiki-Home#lobbys)
@@ -56,6 +57,9 @@ Note: If a color code is used in the same message as a format code, make sure th
 
 	&x      Random Color
 	&y      Random Format
+
+### Plugin Stopped Working
+If this ever happens, make sure to check your servers console for the big nasty error it spat out. Once you find it, just upload it to a website like <www.pastebin.com> and create a ticket, and i'll look into it!
 ***
 
 ## ░ Setup
