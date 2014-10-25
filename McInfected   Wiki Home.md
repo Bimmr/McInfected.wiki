@@ -105,7 +105,7 @@ Settings by default are global, but with a little copy and paste, then can be se
 The default config is as follows
 
 ```YAML
-# default Config.yml - Last Edited in v0.0.9
+# default Config.yml - Last Edited in v0.1.1
 # +-------------------------------------------------------------------------------------------+
 # | For help with codes please look here: https://github.com/Bimmr/McInfected/wiki/Item-Codes |
 # +-------------------------------------------------------------------------------------------+
@@ -166,6 +166,10 @@ Global:
     Can Break: false
     Allowed Blocks:
     - id:wool data:15
+# What kits are allowed to be used in this lobby
+  Allowed Kits:
+  - all
+    
 ```
 ***
 ## Misc
