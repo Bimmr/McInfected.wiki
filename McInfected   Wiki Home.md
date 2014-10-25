@@ -3,7 +3,7 @@ This wiki is still a major work in progress, but I should finish it some time...
 ###  Basics
 * [What is McInfected](https://github.com/Bimmr/McInfected/wiki/McInfected---Wiki-Home#what-is-mcinfected)
 * [Color Codes](https://github.com/Bimmr/McInfected/wiki/McInfected---Wiki-Home#color-codes)
-* [Plugin Stopped Working]()
+* [Plugin Stopped Working](https://github.com/Bimmr/McInfected/wiki/McInfected---Wiki-Home#plugin-stopped-working)
 
 ###  Setup
 * [Lobbys](https://github.com/Bimmr/McInfected/wiki/McInfected---Wiki-Home#lobbys)
