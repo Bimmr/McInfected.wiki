@@ -1,5 +1,3 @@
 # Commands
 
-**
-***
-**Im just fucking around to see what this does
+Still being worked on, for now just use /McInfected Help
