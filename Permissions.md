@@ -1,10 +1,12 @@
 ## All Permissions
-[Basic Permissions](#Basic Permissions)
-[Votes](#Votes)
-[Lives](#Lives)
-[Score](#Score)
-[Lobbies](#Lobbies)
-[Kits](#Kits)
+* [Basic Permissions](#Basic Permissions)
+* [Votes](#Votes)
+* [Lives](#Lives)
+* [Score](#Score)
+* [Lobbies](#Lobbies)
+* [Kits](#Kits)
+
+
 # Basic Permissions
 | Permission Nodes|Children Nodes |Description |
 | ------------- | ------------- |-------------|
