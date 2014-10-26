@@ -15,6 +15,12 @@ This wiki is still a major work in progress, but I should finish it some time...
 * [Items](https://github.com/Bimmr/McInfected/wiki/McInfected---Wiki-Home#items)
 * [Potions](https://github.com/Bimmr/McInfected/wiki/McInfected---Wiki-Home#potions)
 
+### Other Pages
+* [Signs](https://github.com/Bimmr/McInfected/wiki/Signs)
+* [Commands](https://github.com/Bimmr/McInfected/wiki/Commands)
+* [Permissions](https://github.com/Bimmr/McInfected/wiki/Permissions)
+* [Api](https://github.com/Bimmr/McInfected/wiki/API)
+
 ### Addons
 * [Shops](https://github.com/Bimmr/McInfected-Shops/wiki)
 
