@@ -1,24 +1,24 @@
-# Basics Permissions
+## All Permissions
+[Basic Permissions](#Basic Permissions)
+[Votes](#Votes)
+[Lives](#Lives)
+[Score](#Score)
+[Lobbies](#Lobbies)
+[Kits](#Kits)
+# Basic Permissions
 | Permission Nodes|Children Nodes |Description |
 | ------------- | ------------- |-------------|
 | McInfected.*|McInfected.Default|Provides all basic player permissions|
 ||McInfected.Admin||
 ||||
-| McInfected.Default|McInfected.Join.*|Provides **ALL** basic player permissions|
+| McInfected.Default|McInfected.Help|Provides **ALL** basic player permissions|
 ||McInfected.Leave||
 ||McInfected.Vote||
 ||McInfected.Kits.*||
 ||McInfected.Arenas||
 ||McInfected.Lobbys||
 ||McInfected.Stats||
-||McInfected.Help||
 ||||
-| McInfected.Kits.*|McInfected.Kits.Humans.*|Allows players to use **ALL** kits
-| | McInfected.Kits.Zombies.*||
-||||
-| McInfected.Kits.Human.*| | Allows players to use **ALL** Human Kits
-| McInfected.Kits.Zombie.*| | Allows players to use **ALL** Zombie Kits
-| McInfected.Join.*||Allows players to join **ALL** arenas|
 | McInfected.Leave||Allows players to leave the arena|
 | McInfected.Vote||Allows players to vote for their arena|
 | McInfected.Arenas||Allows players to list arenas|
@@ -27,6 +27,7 @@
 | McInfected.Help || Allows players to view the help info
 
 
+# Votes
 |Votes | Decription|
 | ------------- | ------------- |
 | McInfected.Vote.x5 | Provides the player with a vote that counts 5 times|
@@ -35,6 +36,7 @@
 | McInfected.Vote.x2 | Provides the player with a vote that counts 2 times|
 
 
+# Lives
 |Lives | Decription|
 | ------------- | ------------- |
 | McInfected.Lives.x5 | Provides the player 5 human lives|
@@ -43,9 +45,20 @@
 | McInfected.Lives.x2 | Provides the player 2 human lives|
 
 
+# Scores
 |Scores | Decription|
 | ------------- | ------------- |
 | McInfected.Score.x5 | Provides the player with a score multiplier of 5|
 | McInfected.Score.x4 | Provides the player with a score multiplier of 4|
 | McInfected.Score.x3 | Provides the player with a score multiplier of 3|
 | McInfected.Score.x2 | Provides the player with a score multiplier of 2|
+
+
+# Lobbies
+By default everyone has permissions to join all lobbies, but if you want a player to not have permissions to join a lobby, you just have the add the negative.
+For example you need to give the player **-McInfected.Join.<lobbyName>**
+
+
+# Kits
+By default everyone has permissions to use all kits, but if you want a player to not have permissions to use a kit, you just have the add the negative.
+For example you need to give the player **-McInfected.Kits.<KitName>**
