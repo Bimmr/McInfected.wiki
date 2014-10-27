@@ -22,7 +22,7 @@ Then you can use all of McInfected's managers:
 
 
 ## CHandler
-With CHandler you can manage the commands within Infected. For example if you wanted to add a command you just create a new class that extends SubCommand and then you register it in the CHandler. For an example on this, just look here: <https://github.com/Bimmr/McInfected-Shops/blob/master/src/me/bimmr/mcinfectedshops/ShopCommand.java>
+With CHandler you can manage the commands within Infected. For example if you wanted to add a command you just create a new class that extends SubCommand and then you register it in the CHandler. For an example on this, just take a look at the code [Here](https://github.com/Bimmr/McInfected-Shops/blob/master/src/me/bimmr/mcinfectedshops/ShopCommand.java)
 
 ## DisguiseManager
 With DisguiseManager you can check if the player is disguised or you can manually disguise and/or undisguise them yourself.
@@ -44,8 +44,7 @@ MenuManager is just the class I use to get the GUI menus.
 With MenuManager there isn't much you can do, so you can probably just look at it yourself...
 
 ## Messanger
-Messanger is the class all my messages go through. You can use this class to get you're own messages from the Messages.yml(Also requires the FileManager) To do this, you can just take a look at this code:
-<https://github.com/Bimmr/McInfected-Shops/blob/master/src/me/bimmr/mcinfectedshops/ShopCommand.java>
+Messanger is the class all my messages go through. You can use this class to get you're own messages from the Messages.yml(Also requires the FileManager) To do this, you can just take a look at the code [Here](https://github.com/Bimmr/McInfected-Shops/blob/master/src/me/bimmr/mcinfectedshops/ShopCommand.java#L47)
 
 ## MySQLManager
 MySQLManager is just what McInfected uses to get and set data into the MySQL database.
