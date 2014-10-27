@@ -59,13 +59,13 @@ Settings is where McInfected gets all it's settings for... well... pretty much e
 
 # Events
 McInfected has a few events that you can listen for:
-* McInfectedDeathEvent    <-- Called before a player dies
-* McInfectedEquipEvent    <-- Called before a player gets equipped
-* McInfectedInfectEvent   <-- Called before a player gets Infected
-* McInfectedJoinEvent     <-- Called before a player joins the game
-* McInfectedLeaveEvent    <-- Called before a player leaves the game
-* McInfectedReloadEvent   <-- Called before McInfected reloads
-* McInfectedResetEvent    <-- Called when a player gets their info reset (Normally used when a game ends and the player goes back to the lobbby)
-* McInfectedRespawnEvent  <-- Called before a player respawns
-* McInfectedRestoreEvent  <-- Called before a player gets restored to before they joined
-* McInfectedTimerEvent    <-- Called when the timer switches the gamestate
+* **McInfectedDeathEvent **   <-- Called before a player dies
+* **McInfectedEquipEvent**    <-- Called before a player gets equipped
+* **McInfectedInfectEvent**   <-- Called before a player gets Infected
+* **McInfectedJoinEvent**     <-- Called before a player joins the game
+* **McInfectedLeaveEvent**    <-- Called before a player leaves the game
+* **McInfectedReloadEvent**   <-- Called before McInfected reloads
+* **McInfectedResetEvent**    <-- Called when a player gets their info reset (Normally used when a game ends and the player goes back to the lobbby)
+* **McInfectedRespawnEvent**  <-- Called before a player respawns
+* **McInfectedRestoreEvent**  <-- Called before a player gets restored to before they joined
+* **McInfectedTimerEvent **   <-- Called when the timer switches the gamestate
