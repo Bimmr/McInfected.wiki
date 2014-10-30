@@ -6,6 +6,7 @@ This wiki is still a major work in progress, but I should finish it some time...
 * [Plugin Stopped Working](https://github.com/Bimmr/McInfected/wiki/McInfected---Wiki-Home#plugin-stopped-working)
 
 ###  Setup
+* [Tutorial](#tutorial)
 * [Lobbys](https://github.com/Bimmr/McInfected/wiki/McInfected---Wiki-Home#lobbys)
 * [Arenas](https://github.com/Bimmr/McInfected/wiki/McInfected---Wiki-Home#arenas)
 * [Kits](https://github.com/Bimmr/McInfected/wiki/McInfected---Wiki-Home#kits)
@@ -69,6 +70,11 @@ If this ever happens, make sure to check your servers console for the big nasty 
 ***
 
 ## ░ Setup
+
+### Tutorial
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=F5xgDjVM7jo
+" target="_blank"><img src="http://img.youtube.com/vi/F5xgDjVM7jo/0.jpg" 
+alt="Tutorial" width="340" height="280" border="10" /></a>
 
 ### Lobbys
 Note: _I know the plural of Lobby is Lobbies, but I started coding them as "Lobbys" instead of "Lobbies" and it's to late to go back now!_
