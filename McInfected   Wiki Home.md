@@ -73,7 +73,7 @@ If this ever happens, make sure to check your servers console for the big nasty 
 ### Lobbys
 Note: _I know the plural of Lobby is Lobbies, but I started coding them as "Lobbys" instead of "Lobbies" and it's to late to go back now!_
 
-When creating a lobby, you can either create one with the command **/McInfected Setup Lobby CreateLobby** or you can navigate through the setup command menu and click on "Create Lobby"
+When creating a lobby, you can either create one by opening the setup menu (**/McInfected Setup**) or with the command **/McInfected Setup Lobby CreateLobby** or you can navigate through the setup command menu and click on "Create Lobby"
 
 After that, it'll prompt you for a Lobby name.
 
@@ -81,7 +81,7 @@ After that, it'll prompt you for a Lobby name.
 
 Just enter the name of the wanted lobby.
 When the lobby gets created, it will set the lobby's location to where you are currently standing.
-To change this either navigate through the setup command menu, and click Locations, or type **/McInfected Setup Lobby <LobbyName> Location Set**
+To change this either open the setup menu (**/McInfected Setup**) or navigate through chat menu, and click Locations, or type **/McInfected Setup Lobby <LobbyName> Location Set**
 
 Using **/McInfeted Setup Lobby <LobbyName> will show all the different ways to modify/configure this lobby.
 
@@ -89,7 +89,7 @@ Now you just need to setup some Arenas
 
 ### Arenas
 
-To create an arena, you can either use the command **/McInfected Setup Lobby <LobbyName> Arenas CreateArena** or navigate through the command menu and click Create Arena.
+To create an arena, you can either use the command **/McInfected Setup Lobby <LobbyName> Arenas CreateArena** or by opening the setup menu (**/McInfected Setup**) and navigating through it.
 
 After that it'll prompt you to enter the Arena's name
 ![Prompt](http://i.imgur.com/HoyxcXv.png)
@@ -104,7 +104,7 @@ Kits are one of my favourite things in McInfected. Just the thought that everyon
 Kits are almost all the way configurable.
 ![Zombie Kit](http://i.imgur.com/WvtruMM.png)
 
-When you go to create a kit you can pretty much just copy and paste a pre-existing kit, then just edit the values, just make sure you put the kit in the right group!
+When you go to create a kit, you can either create one by opening the setup menu (**/McInfected Setup**) and choosing kits, or you can pretty much just copy and paste a pre-existing kit from the _Kits.yml_, then just edit the values, **just make sure you put the kit in the right group**!
 
 ### Settings
 Settings by default are global, but with a little copy and paste, then can be set per lobby.
