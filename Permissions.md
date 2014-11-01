@@ -58,9 +58,9 @@
 
 # Lobbies
 By default everyone has permissions to join all lobbies, but if you want a player to not have permissions to join a lobby, you just have the add the negative.
-For example you need to give the player **-McInfected.Join.<lobbyName>**
+For example you need to give the player `-McInfected.Join.<lobbyName>`
 
 
 # Kits
 By default everyone has permissions to use all kits, but if you want a player to not have permissions to use a kit, you just have the add the negative.
-For example you need to give the player **-McInfected.Kits.<KitName>**
+For example you need to give the player `-McInfected.Kits.<KitName>`
