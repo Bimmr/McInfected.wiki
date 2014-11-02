@@ -125,9 +125,9 @@ Settings by default are global, but with a little copy and paste, then can be se
 The default config is as follows
 
 ```YAML
-# default Config.yml - Last Edited in v0.1.1
+# default Config.yml - Last Edited in v0.1.7
 # +-------------------------------------------------------------------------------------------+
-# | For help with codes please look here: https://github.com/Bimmr/McInfected/wiki/Item-Codes |
+# | For help with the file, visit here: https://github.com/Bimmr/McInfected/wiki/             |
 # +-------------------------------------------------------------------------------------------+
 # MySQL support
 MySQL:
@@ -141,7 +141,7 @@ MySQL:
 Updates:
   Check: true
   Download: false
-# What style of GUI did you want(Glass/Piston)
+# What style of GUI did you want(glass/piston)
 GUI Style: piston
 # What commands are allowed in the lobby besides infected commands?
 Allowed Commands:
@@ -156,6 +156,13 @@ Score System:
   Win: 15
   Loose: -1
   GameEnd: 5
+Settings:
+# Useful for the developer to see whats going on
+  Debug Mode: false
+# Using the death event will remove some of the combat lag
+  Use Death Event: true
+# Require players to have an empty inventory before joining
+  Require Empty Inventory: false
 Global:
   Time:
 # How long is each game state? (Seconds)
@@ -174,6 +181,8 @@ Global:
     Allowed To Join Started Games: true
 # Should the players be able to loose hunger in game?
     Allowed To Loose Hunger: false
+# Should the humans be able to regenerate health in game?
+    Allowed To Regenerate Health: false
   Misc:
 # Are mobs allowed to target players in game?
     Mobs Can Target Players: false
@@ -189,6 +198,9 @@ Global:
 # What kits are allowed to be used in this lobby
   Allowed Kits:
   - all
+# What kits are not allowed to be used in this lobby(Follows same format as Allowed Kits
+  Blocked Kits: []
+    
     
 ```
 ***
