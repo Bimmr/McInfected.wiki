@@ -1,18 +1,18 @@
 This wiki is still a major work in progress, but I should finish it some time...
 # ░ Table of Contents
-###  [Basics](#basics)
+###  [Basics](#-basics)
 * [What is McInfected](#what-is-mcinfected)
 * [Color Codes](#color-codes)
 * [Plugin Stopped Working](#plugin-stopped-working)
 
-###  [Setup](#░-setup)
+###  [Setup](#-setup)
 * [Tutorial](#tutorial)
 * [Lobbys](#lobbys)
 * [Arenas](#arenas)
 * [Kits](#kits)
 * [Settings](#settings)
 
-### [Misc](#misc)
+### [Misc](#-misc)
 * [Items](#items)
 * [Potions](#potions)
 
