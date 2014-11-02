@@ -192,7 +192,8 @@ Global:
     
 ```
 ***
-## Misc
+
+## ░ Misc
 
 ### Items
 If you don't know the item name/id of the item you want, I would recommend checking out <http://minecraft-ids.grahamedgecombe.com/> as they have an awesome page that shows all of Minecraft's items
