@@ -1,20 +1,20 @@
 This wiki is still a major work in progress, but I should finish it some time...
 # ░ Table of Contents
-###  Basics
-* [What is McInfected](https://github.com/Bimmr/McInfected/wiki/McInfected---Wiki-Home#what-is-mcinfected)
-* [Color Codes](https://github.com/Bimmr/McInfected/wiki/McInfected---Wiki-Home#color-codes)
-* [Plugin Stopped Working](https://github.com/Bimmr/McInfected/wiki/McInfected---Wiki-Home#plugin-stopped-working)
+###  [Basics](#basics)
+* [What is McInfected](#what-is-mcinfected)
+* [Color Codes](#color-codes)
+* [Plugin Stopped Working](#plugin-stopped-working)
 
-###  Setup
+###  [Setup](#░-setup)
 * [Tutorial](#tutorial)
-* [Lobbys](https://github.com/Bimmr/McInfected/wiki/McInfected---Wiki-Home#lobbys)
-* [Arenas](https://github.com/Bimmr/McInfected/wiki/McInfected---Wiki-Home#arenas)
-* [Kits](https://github.com/Bimmr/McInfected/wiki/McInfected---Wiki-Home#kits)
-* [Settings](https://github.com/Bimmr/McInfected/wiki/McInfected---Wiki-Home#settings)
+* [Lobbys](#lobbys)
+* [Arenas](#arenas)
+* [Kits](#kits)
+* [Settings](#settings)
 
-### Misc
-* [Items](https://github.com/Bimmr/McInfected/wiki/McInfected---Wiki-Home#items)
-* [Potions](https://github.com/Bimmr/McInfected/wiki/McInfected---Wiki-Home#potions)
+### [Misc](#misc)
+* [Items](#items)
+* [Potions](#potions)
 
 ### Other Pages
 * [Signs](https://github.com/Bimmr/McInfected/wiki/Signs)
