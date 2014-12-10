@@ -16,7 +16,8 @@
 | McInfected.Default|McInfected.Help|Provides **ALL** basic player permissions|
 ||McInfected.Leave||
 ||McInfected.Vote||
-||McInfected.Kits.*||
+||McInfected.Join|This is needed to use the command|
+||McInfected.Kit|This is needed to use the command |
 ||McInfected.Arenas||
 ||McInfected.Lobbys||
 ||McInfected.Stats||
@@ -57,10 +58,10 @@
 
 
 # Lobbies
-By default everyone has permissions to join all lobbies, but if you want a player to not have permissions to join a lobby, you just have the add the negative.
+By default everyone has permissions to join all lobbies, but if you want a player to not have permissions to join a lobby, you just have the add the negative. Remember that the player will still need McInfected.Join to use the join command.
 For example you need to give the player `-McInfected.Join.<lobbyName>`
 
 
 # Kits
-By default everyone has permissions to use all kits, but if you want a player to not have permissions to use a kit, you just have the add the negative.
+By default everyone has permissions to use all kits, but if you want a player to not have permissions to use a kit, you just have the add the negative. Rememeber that the player will still need McInfected.Kit to use the kit command.
 For example you need to give the player `-McInfected.Kits.<KitName>`
