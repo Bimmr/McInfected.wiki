@@ -24,6 +24,7 @@ This wiki is still a major work in progress, but I should finish it some time...
 
 ### Addons
 * [Shops](https://github.com/Bimmr/McInfected-Shops/wiki)
+* [Dedicated](https://github.com/Bimmr/McInfected-Dedicated/wiki)
 
 ***
 ## ░ Basics
