@@ -20,7 +20,6 @@ This wiki is still a major work in progress, but I should finish it some time...
 * [Signs](https://github.com/Bimmr/McInfected/wiki/Signs)
 * [Commands](https://github.com/Bimmr/McInfected/wiki/Commands)
 * [Permissions](https://github.com/Bimmr/McInfected/wiki/Permissions)
-* [Api](https://github.com/Bimmr/McInfected/wiki/API)
 
 ### Addons
 * [Shops](https://github.com/Bimmr/McInfected-Shops/wiki)
