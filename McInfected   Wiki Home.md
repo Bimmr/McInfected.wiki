@@ -21,6 +21,7 @@
 * [Permissions](https://github.com/Bimmr/McInfected/wiki/Permissions)
 
 ### Addons
+* [Ranks](https://github.com/Bimmr/McInfected-Ranks/wiki)
 * [Shops](https://github.com/Bimmr/McInfected-Shops/wiki)
 * [Dedicated](https://github.com/Bimmr/McInfected-Dedicated/wiki)
 
