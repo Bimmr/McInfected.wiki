@@ -24,6 +24,9 @@
 * [Ranks](https://github.com/Bimmr/McInfected-Ranks/wiki)
 * [Shops](https://github.com/Bimmr/McInfected-Shops/wiki)
 * [Dedicated](https://github.com/Bimmr/McInfected-Dedicated/wiki)
+* [CustomSigns](https://github.com/Bimmr/McInfected-CustomSigns/wiki)
+* [KitNPC](https://github.com/Bimmr/McInfected-KitNPC/wiki)
+* [LobbyItems](https://github.com/Bimmr/McInfected-LobbyItems/wiki)
 
 ***
 ## ░ Basics
