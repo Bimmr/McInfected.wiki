@@ -75,8 +75,8 @@ If this ever happens, make sure to check your servers console for the big nasty 
 ## ░ Setup
 
 **Somethings to note when setting McInfected up are:**
-- _McInfected does not protect the arena/lobby, it just prevents the users in it from breaking anything their not supposed to._
-- _You can have the lobbys in a different world from other lobbies or the regular world, but try and keep the lobby and it's arenas in the same world._
+- _McInfected does not protect the arena/lobby, it just prevents the users in it from breaking anything they're not supposed to._
+- _You can have the lobbys in a different world from other lobbies or the regular world, but try and keep the lobby and its arenas in the same world._
 
 ### Tutorial
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=F5xgDjVM7jo
