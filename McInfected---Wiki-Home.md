@@ -277,7 +277,7 @@ I think that the way McInfected handles items is a cool approach because it allo
 
 
 **CrackShot**
-
+You would probably want to check out CrackShot's wiki on how to make it's items work for other plugins: https://github.com/Shampaggon/CrackShot/wiki/Frequently-Asked-Questions#flexibility
     gun:<Gun name>
 
 ### Potions
