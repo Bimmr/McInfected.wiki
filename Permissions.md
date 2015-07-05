@@ -51,10 +51,10 @@
 # Scores
 |Scores | Decription|
 | ------------- | ------------- |
-| McInfected.Score.x5 | Provides the player with a score multiplier of 5|
-| McInfected.Score.x4 | Provides the player with a score multiplier of 4|
-| McInfected.Score.x3 | Provides the player with a score multiplier of 3|
-| McInfected.Score.x2 | Provides the player with a score multiplier of 2|
+| McInfected.Score.x125 | Provides the player with a score multiplier of 1.25|
+| McInfected.Score.x150 | Provides the player with a score multiplier of 1.5|
+| McInfected.Score.x175 | Provides the player with a score multiplier of 1.75|
+| McInfected.Score.x200 | Provides the player with a score multiplier of 2|
 
 
 # Lobbies
