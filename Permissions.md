@@ -3,6 +3,7 @@
 * [Votes](#votes)
 * [Lives](#lives)
 * [Score](#score)
+* [Extras](#extras)
 * [Lobbies](#lobbies)
 * [Kits](#kits)
 
