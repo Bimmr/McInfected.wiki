@@ -56,6 +56,11 @@
 | McInfected.Score.x175 | Provides the player with a score multiplier of 1.75|
 | McInfected.Score.x200 | Provides the player with a score multiplier of 2|
 
+# Extras
+|Extra| Decription|
+| ------------- | ------------- |
+| McInfected.Extra.ChangeKit | Change a kit no matter how far into a game |
+| McInfected.Extra.AnyVote | Vote for any arena no matter the restrictions |
 
 # Lobbies
 By default everyone has permissions to join all lobbies, but if you want a player to not have permissions to join a lobby, you just have the add the negative. Remember that the player will still need McInfected.Join to use the join command.
