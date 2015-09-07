@@ -1,47 +1,34 @@
-* In your plugin.yml add `depend: [McInfected]` or `softdepend: [McInfected]`
+## Using McInfected
+* To start off you would probably want to add McInfected to either your plugin's depends or softdepends.  
+  `depend: [McInfected]` or `softdepend: [McInfected]`
 
- ## Using McInfected
- `McInfected mcInfected = (McInfected)(Bukkit.getPluginManager().getPlugin("McInfected")`
+* `McInfected mcInfected = (McInfected)(Bukkit.getPluginManager().getPlugin("McInfected")`
 
- Then you can use all of McInfected's managers:
- * [CHandler](#chandler)
- * [FileManager](#filemanager)
- * [KitManager](#kitmanager)
- * [LobbyManager](#lobbymanager)
- * [ArenaManager](#arenamanager)
- * [Messanager](#messanger)
- * [ScoreSystem](#scoresystem)
- * [Settings](#settings)
+# Table Of Contents
+* [Lobbies](#Lobbies)
+* [Arenas](#Arenas)
+* [Players](#Players)
+* [Stats](#Stats)
+* [Events](#Events)
 
- * [**Events**](#events)
+### Lobbies
+ Lobbies are probably going to be the main thing that you need to get/use.  
+  `McInfected#getLobbyManager().getLobby("LobbyName")` will return the LobbyManager instance. From here you can get the lobby.
 
+### Arenas
+  In order to get an arena you'll need to get the ArenaManager from the Lobby.  
+  `McInfected#getLobbyManager().getLobby("LobbyName").getArenaManager()` From there you can get the arena's info.
 
- ## CHandler
- With CHandler you can manage the commands within Infected. For example if you wanted to add a command you just create a new class that extends SubCommand and then you register it in the CHandler. For an example on this, just take a look at the code [Here](https://github.com/Bimmr/McInfected-Shops/blob/master/src/me/bimmr/mcinfectedshops/ShopCommand.java)
+### Players
+  In McInfected players get saved as an `IPlayer`. You can get the player's IPlayer by getting the LobbyManager and then getting the IPlayer.  
+  `McInfected#getLobbyManager().getIPlayer(player)`
 
- ## FileManager
- With FileManager you have full control over every McInfected file. You can use this to set/get values from any of the files
+### Stats
+  To get a player's stats you'll need to get their IStats, there are two ways to do this.  
+  1. Use `IPlayer#getIStats()`
+  2. Create a new IStats. `IStats stats = new IStats("playername")` This will check if the player is in the lobby and if the answer is yes it will grab their IStats instead of making a brand new one.
 
- ## KitManager
- With KitManager you can control the kits that McInfected uses. You can create your own, get the already in game kits, or delete/unload some.
-
- ## LobbyManager
- LobbyManager is one of the most used things within Infected, when ever a piece of code needs to see the gamestate or get a player that's in McInfected's IPlayer.
-
- ### ArenaManager
- The ArenaManager is within the Lobby class, this allows for every lobby to have it's own group of arenas. The way you access the arena manager is through: `mcInfected.getLobbyManager().getLobby("Lobby Name").getArenaManager()`
-
- ## Messanger
- Messanger is the class all my messages go through. You can use this class to get you're own messages from the Messages.yml(Also requires the FileManager) To do this, you can just take a look at the code [Here](https://github.com/Bimmr/McInfected...me/bimmr/mcinfectedshops/ShopCommand.java#L47)
-
- ## ScoreSystem
- ScoreSystem is what McInfected uses to edit a player's score with the appropriate multiplier and score.
-
- ## Settings
- Settings is where McInfected gets all it's settings for... well... pretty much everything.
-
-
- # Events
+## Event
  McInfected has a few events that you can listen for:
  * **McInfectedDeathEvent**--Called before a player dies
  * **McInfectedEquipEvent**--Called before a player gets equipped
