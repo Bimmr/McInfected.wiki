@@ -19,6 +19,7 @@
 * [Signs](https://github.com/Bimmr/McInfected/wiki/Signs)
 * [Commands](https://github.com/Bimmr/McInfected/wiki/Commands)
 * [Permissions](https://github.com/Bimmr/McInfected/wiki/Permissions)
+* [Developer API](https://github.com/Bimmr/McInfected/wiki/Developer-API)
 
 ### Addons
 * [Ranks](https://github.com/Bimmr/McInfected-Ranks/wiki)
