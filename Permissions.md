@@ -71,3 +71,5 @@ For example you need to give the player `-McInfected.Join.<lobbyName>`
 # Kits
 By default everyone has permissions to use all kits, but if you want a player to not have permissions to use a kit, you just have the add the negative. Rememeber that the player will still need McInfected.Kit to use the kit command.
 For example you need to give the player `-McInfected.Kits.<KitName>`
+
+You can also disable them from getting all the permissions by default in the config.
