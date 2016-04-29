@@ -214,8 +214,6 @@ Global:
 ### Items
 If you don't know the item name/id of the item you want, I would recommend checking out <http://minecraft-ids.grahamedgecombe.com/> as they have an awesome page that shows all of Minecraft's items
 
-If you don't know the enchantment name/id of the enchantment you want, I would recommend checking out <http://minecraft.gamepedia.com/Enchanting#Enchantments> as they have an awesome page that shows all of Minecraft's enchantments.
-
 For the people who already have items on their server they want to use, they can always use McInfected's Item code command and see the item. **/McInfected Admin ItemCode**
 
 I think that the way McInfected handles items is a cool approach because it allows full customization to each and every item. Below is how McInfected creates the Items.
@@ -238,7 +236,7 @@ I think that the way McInfected handles items is a cool approach because it allo
     
 
 **Enchantments**
-
+I recommend using the Enchantment ID, which can be found on <http://minecraft.gamepedia.com/Enchanting#Enchantments>, as Spigot/Bukkit names the enchantments a little differently than what you would expect.
     enchant:<Enchantment Id or Name> <--- Not putting an enchant levels means level 1
     enchantment:<Enchantment Id or Name>-<Enchantment Level>
     
@@ -279,12 +277,12 @@ I think that the way McInfected handles items is a cool approach because it allo
 
 **CrackShot**
 
-You would probably want to check out CrackShot's wiki on how to make it's items work for other plugins: https://github.com/Shampaggon/CrackShot/wiki/Frequently-Asked-Questions#flexibility
+You would probably want to check out CrackShot's wiki on how to make its items work for other plugins: https://github.com/Shampaggon/CrackShot/wiki/Frequently-Asked-Questions#flexibility
 
     gun:<Gun name>
 
 ### Potions
-If you don't know the exact potion name, or the exact potion id, make sure to check out <http://minecraft.gamepedia.com/Status_effect#List_of_effects> for all the potion effects in minecraft.
+If you don't know the exact potion name or the exact potion id, make sure to check out <http://minecraft.gamepedia.com/Status_effect#List_of_effects> for all the potion effects in Minecraft.
 
 **Potion**
 
