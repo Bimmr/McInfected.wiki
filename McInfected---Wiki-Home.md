@@ -236,7 +236,9 @@ I think that the way McInfected handles items is a cool approach because it allo
     
 
 **Enchantments**
+
 I recommend using the Enchantment ID, which can be found on <http://minecraft.gamepedia.com/Enchanting#Enchantments>, as Spigot/Bukkit names the enchantments a little differently than what you would expect.
+
     enchant:<Enchantment Id or Name> <--- Not putting an enchant levels means level 1
     enchantment:<Enchantment Id or Name>-<Enchantment Level>
     
@@ -271,7 +273,7 @@ I recommend using the Enchantment ID, which can be found on <http://minecraft.ga
 
 **Misc**
 
-    splash:true       <--- Will turn the potion into a splash potion
+    splash:true       <--- (No Longer Supported since McInfected 1.3.2)
     glow:true         <--- Will make the item glow without any enchantments
 
 
