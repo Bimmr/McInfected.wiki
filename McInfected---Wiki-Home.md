@@ -274,10 +274,10 @@ I recommend using the Enchantment ID, which can be found on <http://minecraft.ga
 **Attributes**
 
 Attributes are something that was added in Minecraft 1.10. It allows you to add/replace/multiply-percent different modifiers to different items based on where the item is.
-[Attribute Types](http://bimmr.github.io/BimmCore/me/bimmr/bimmcore/items/attributes/AttributeType.html)
-[Slots](http://bimmr.github.io/BimmCore/me/bimmr/bimmcore/items/attributes/Slot.html)
-Value <- Number value
-[Operations](http://bimmr.github.io/BimmCore/me/bimmr/bimmcore/items/attributes/Operation.html)
+* [Attribute Types](http://bimmr.github.io/BimmCore/me/bimmr/bimmcore/items/attributes/AttributeType.html)
+* [Slots](http://bimmr.github.io/BimmCore/me/bimmr/bimmcore/items/attributes/Slot.html)
+* Value <- Number value
+* [Operations](http://bimmr.github.io/BimmCore/me/bimmr/bimmcore/items/attributes/Operation.html)
 
 `attribute:<Attribute Type>,<Slot>,<Value>,<Operation>`
     
