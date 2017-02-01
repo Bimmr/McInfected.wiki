@@ -1,3 +1,7 @@
+This page does get forgotten about, if something doesn't work as it should please let me know so I can update this page.
+***
+
+
 ## Using McInfected
 * To start off you would probably want to add McInfected to either your plugin's depends or softdepends.  
   `depend: [McInfected]` or `softdepend: [McInfected]`
