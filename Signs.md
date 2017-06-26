@@ -7,7 +7,7 @@ Lobby signs are used so players are able to see the lobby's info before joining,
 
 To create this sign, you're going to want to create a sign just like this, except your's will auto-format after you place the sign
 
-![Like this](https://bimmr6696.000webhostapp.com/signs/Sign.php?Line1=%5BMcInfected%5D&Line2=%3CLobby+Name%3E&Line3=&Line4=)
+![Like this](google.com)
 ![Like This](https://bimmr6696.000webhostapp.com/signs/Sign.php?Line1=%264%5BMcInfected%5D&Line2=%263Nether&Line3=%26e0%2F20&Line4=%262InLobby)
 
 To create this sign, you're going to want to create a sign just like this, except your's will auto-format after you place the sign
