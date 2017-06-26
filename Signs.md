@@ -8,9 +8,7 @@ Lobby signs are used so players are able to see the lobby's info before joining,
 To create this sign, you're going to want to create a sign just like this, except your's will auto-format after you place the sign
 
 
-![Like this](https://bimmr6696.000webhostapp.com/signs/Sign.php?
-Line1=[McInfected]&Line2=<Lobby Name>&Line3=&Line4=)
-![Like This](https://bimmr6696.000webhostapp.com/signs/Sign.php?Line1=%264%5BMcInfected%5D&Line2=%263Nether&Line3=%26e0%2F20&Line4=%262InLobby)
+![Like This](https://bimmr6696.000webhostapp.com/signs/Sign.php?Line1=[McInfected]&Line2=<Lobby Name>&Line3=&Line4=)6e0%2F20&Line4=%262InLobby)
 
 # Command
 Command signs are used to force a player to type a command upon clicking, these include but are not limited to Infected's commands. 
