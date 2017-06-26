@@ -28,6 +28,7 @@
 * [CustomSigns](https://github.com/Bimmr/McInfected-CustomSigns/wiki)
 * [KitNPC](https://github.com/Bimmr/McInfected-KitNPC/wiki)
 * [LobbyItems](https://github.com/Bimmr/McInfected-LobbyItems/wiki)
+* [LeaderBoards](https://github.com/Bimmr/McInfected-Leaderboard/wiki)
 
 ***
 ## ░ Basics
