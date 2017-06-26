@@ -13,4 +13,4 @@ To create this sign, you're going to want to create a sign just like this, excep
 To create this sign, you're going to want to create a sign just like this, except your's will auto-format after you place the sign
 
 
-![Like This](https://bimmr6696.000webhostapp.com/signs/Sign.php?Line1=%5BMcInfected%5D&Line2=Command&Line3=%3CInsert+Cmd%3E&Line4=%3CHere%3E)![Like This](https://bimmr6696.000webhostapp.com/signs/Sign.php?Line1=%264%5BMcInfected%5D&Line2=%266%5B%26eCommand%266%5D&Line3=McInfected+Join&Line4=Nether)
+![Like This](https://bimmr6696.000webhostapp.com/signs/Sign.php?Line1=%5BMcInfected%5D&Line2=Command&Line3=%3CInsert+Cmd%3E&Line4=%3CHere%3E)![Like This](https://bimmr6696.000webhostapp.com/signs/Sign.php?Line1=%264%5BMcInfected%5D&Line2=%266%5B%26eCommand%266%5D&Line3=Join&Line4=Nether)
