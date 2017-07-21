@@ -13,7 +13,7 @@ This page does get forgotten about so if something doesn't work as it should ple
 * [Arenas](#Arenas)
 * [Players](#Players)
 * [Stats](#Stats)
-* [Events](#Events)
+* [Events](#Event)
 
 ### Lobbies
  Lobbies are probably going to be the main thing that you need to get/use.  
