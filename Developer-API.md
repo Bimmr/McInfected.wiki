@@ -1,4 +1,4 @@
-This page does get forgotten about, if something doesn't work as it should please let me know so I can update this page.
+This page does get forgotten about so if something doesn't work as it should please let me know so I can update this page.
 ***
 
 
@@ -33,14 +33,19 @@ This page does get forgotten about, if something doesn't work as it should pleas
   2. Create a new IStats. `IStats stats = new IStats("playername")` This will check if the player is in the lobby and if the answer is yes it will grab their IStats instead of making a brand new one.
 
 ## Event
- McInfected has a few events that you can listen for:
- * **McInfectedDeathEvent**--Called before a player dies
- * **McInfectedEquipEvent**--Called before a player gets equipped
- * **McInfectedInfectEvent**--Called before a player gets Infected
- * **McInfectedJoinEvent**--Called before a player joins the game
- * **McInfectedLeaveEvent**--Called before a player leaves the game
- * **McInfectedReloadEvent**--Called before McInfected reloads
- * **McInfectedResetEvent**--Called when a player gets their info reset (Normally used when a game ends and the player goes back to the lobbby)
- * **McInfectedRespawnEvent**--Called before a player respawns
- * **McInfectedRestoreEvent**--Called before a player gets restored to before they joined
- * **McInfectedTimerEvent**--Called when the timer switches the gamestate 
+ McInfected has a few events that you can listen to:
+ * **McInfectedGameEndEvent**--Called when the game ends
+ * **McInfectedGameScoreboardUpdateEvent**--Called when the scoreboard gets updated
+ * **McInfectedGameTimerEvent**--Called when the game type changes
+ * **McInfectedPlayerDeathEvent**--Called when a player dies
+ * **McInfectedPlayerEquipEvent**--Called when a player gets equiped
+ * **McInfectedPlayerInfectEvent**--Called when a player gets infected
+ * **McInfectedPlayerJoinEvent**--Called when a player joins
+ * **McInfectedPlayerLeaveEvent**--Called when a player leaves
+ * **McInfectedPlayerResetEvent**--Called when a player gets reset
+ * **McInfectedPlayerRespawnEvent**--Called when the player is respawned 
+ * **McInfectedPlayerRestoreEvent**--Called when the player's inventory, etc is restored
+ * **McInfectedReloadEvent**--Called when McInfected reloads
+
+* **McInfectedPlayerExpChangeEvent** --Called when a player's exp gets changed
+* **McInfectedPlayerRankChangeEvent** --Called when a player's rank changes
