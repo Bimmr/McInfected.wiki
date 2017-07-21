@@ -47,5 +47,6 @@ This page does get forgotten about so if something doesn't work as it should ple
  * **McInfectedPlayerRestoreEvent**--Called when the player's inventory, etc is restored
  * **McInfectedReloadEvent**--Called when McInfected reloads
 
+### McInfected Ranks
 * **McInfectedPlayerExpChangeEvent** --Called when a player's exp gets changed
 * **McInfectedPlayerRankChangeEvent** --Called when a player's rank changes
