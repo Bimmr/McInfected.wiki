@@ -50,5 +50,5 @@ This page does get forgotten about so if something doesn't work as it should ple
  * **McInfectedReloadEvent**--Called when McInfected reloads
 
 ### McInfected Ranks
-* **McInfectedExpChangeEvent** --Called when a player's exp gets changed
-* **McInfectedRankChangeEvent** --Called when a player's rank changes
+* **McInfectedPlayerExpChangeEvent** --Called when a player's exp gets changed
+* **McInfectedPlayerRankChangeEvent** --Called when a player's rank changes
