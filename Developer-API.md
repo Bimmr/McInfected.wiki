@@ -34,6 +34,8 @@ This page does get forgotten about so if something doesn't work as it should ple
 
 ## Event
  McInfected has a few events that you can listen to:
+
+### McInfected
  * **McInfectedGameEndEvent**--Called when the game ends
  * **McInfectedGameScoreboardUpdateEvent**--Called when the scoreboard gets updated
  * **McInfectedGameTimerEvent**--Called when the game type changes
@@ -48,5 +50,5 @@ This page does get forgotten about so if something doesn't work as it should ple
  * **McInfectedReloadEvent**--Called when McInfected reloads
 
 ### McInfected Ranks
-* **McInfectedPlayerExpChangeEvent** --Called when a player's exp gets changed
-* **McInfectedPlayerRankChangeEvent** --Called when a player's rank changes
+* **McInfectedExpChangeEvent** --Called when a player's exp gets changed
+* **McInfectedRankChangeEvent** --Called when a player's rank changes
