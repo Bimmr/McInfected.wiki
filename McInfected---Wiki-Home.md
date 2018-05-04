@@ -117,7 +117,7 @@ Then you're ready to start playing!
 
 Kits are one of my favourite things in McInfected. Just the thought that everyone can be playing with different equipment keeps the game fresh and exciting.
 Kits are almost all the way configurable.
-![Zombie Kit](http://i.imgur.com/WvtruMM.png)
+![Zombie Kit](https://i.imgur.com/Afoahdu.png)
 
 When you go to create a kit, you can either create one by opening the setup menu (**/McInfected Setup**) and choosing kits, or you can pretty much just copy and paste a pre-existing kit from the _Kits.yml_, then just edit the values, **just make sure you put the kit in the right group**!
 
