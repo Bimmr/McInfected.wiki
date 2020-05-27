@@ -1,4 +1,4 @@
-[Lobby](https://github.com/Bimmr/McInfected/wiki/Signs#lobby)|[Command](https://github.com/Bimmr/McInfected/wiki/Signs#command)
+[Lobby](https://github.com/Bimmr/McInfected/wiki/Signs#lobby) | [Command](https://github.com/Bimmr/McInfected/wiki/Signs#command)
 
 ***
 
