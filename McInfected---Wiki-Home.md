@@ -218,10 +218,8 @@ For the people who already have items on their server they want to use, they can
 
 I think that the way McInfected handles items is a cool approach because it allows full customization to each and every item. Below is how McInfected creates the Items.
 
-```
-item:DIAMOND_SWORD name:&9Blue_Sword lore:Lore_Line1 lore:Lore_Line2 enchantment:DAMAGE_ALL,1 flag:HIDE_ENCHANTMENTS
+`item:DIAMOND_SWORD name:&9Blue_Sword lore:Lore_Line1 lore:Lore_Line2 enchantment:DAMAGE_ALL,1 flag:HIDE_ENCHANTMENTS`
 
-```
 Here are all the different parameters you can use:
 
 ```YAML
