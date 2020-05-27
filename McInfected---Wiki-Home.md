@@ -224,29 +224,73 @@ item:DIAMOND_SWORD name:&9Blue_Sword lore:Lore_Line1 lore:Lore_Line2 enchantment
 ```
 Here are all the different parameters you can use:
 
-```
+```YAML
+# Sets the item type
 item:TYPE | gun:GUNNAME
+
+# Sets the quantity
 amount:AMOUNT
+
+# Sets the damage/data
 data:DAMAGE
+
+# Sets the name (Use _ to represent spaces)
 name:NAME
+
+# Adds lore (Use _ to represent spaces)
 lore:LORE
+
+# Adds enchantments
 enchantment:ENCHANTMENT,VALUE
+
+# Adds flags
 flag:FLAG
+
 display:DISPLAY
+
+# Adds attributes
 attribute:ATTRIBUTE,SLOT,VALUE,OPERATION
+
+# Customize a potion
 potion:POTION,[DURATION|EXTENDED],[STRENGTH|UPGRADED]
+
+# Customize leather armour colours
 leather-colour:RRR,GGG,BBB
+
+# Set the book's author
 book-author:BOOK_AUTHOR
+
+# Set the book's title
 book-title:BOOK_TITLE
+
+# Add a books page (Use _ to represent spaces)
 book-page:BOOK_PAGE
+
+# Add a pattern and colour to a banner
 banner:PATTERN,COLOR
+
+# Customize the firework
 firework:FIREWORK,TRAIL,FLICKER
+
+# Add a firework colour
 firework-color:RRR,GGG,BBB
+
+# Add a firework fade colour
 firework-fade-color:RRR,GGG,BBB
-owner:[OWNER|UUID|URL]
+
+# Set a player skull's owner
+owner:[OWNER|UUID|URL|texture]
+
+# Add enchantments to an enchanted book
 stored-enchantment:STORED_ENCHANTMENT,VALUE
+
+# Customize the tropical fish in the bucket
 tropical-fish:COLOR,PATTERN,PATTERN_COLOR
+
+# Set the item to be unbreakable
 unbreakable
+
+# Set the item to glow
 glow
 
 ```
