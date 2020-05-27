@@ -219,101 +219,29 @@ For the people who already have items on their server they want to use, they can
 
 I think that the way McInfected handles items is a cool approach because it allows full customization to each and every item. Below is how McInfected creates the Items.
 
-**Item Type**
+item:DIAMOND_SWORD name:&9Blue_Sword lore:Lore_Line1 lore:Lore_Line2 enchantment:DAMAGE_ALL,1 flag:HIDE_ENCHANTMENTS
 
-    id:<Item Id or Name>
-    item:<Item Id or Name>
-
-
-**Item Durability/Data**
-
-    data:<Item Durability>
-    
-
-**Amount**
-
-    amount:<Amount>
-    quantity:<Amount>
-    
-
-**Enchantments**
-
-I recommend using the Enchantment ID, which can be found on <http://minecraft.gamepedia.com/Enchanting#Enchantments>, as Spigot/Bukkit names the enchantments a little differently than what you would expect.
-
-    enchant:<Enchantment Id or Name> <--- Not putting an enchant levels means level 1
-    enchantment:<Enchantment Id or Name>-<Enchantment Level>
-    
-
-**Item Name**
-
-    name:<Item Name>
-    title:<Item Name>
-    
-
-**Lore**
-
-    lore:<Line_1|Line_2>
-
-
-**Skull Heads**
-
-    owner:<Player Name> <--- Used on Skulls
-    player:<Player Name>
-    
-
-**Leather Colors**
-
-    color:<red>,<green>,<blue> - Used on Leather Armor(http://www.colorschemer.com/online.html)
-    colour:<red>,<green>,<blue> - Used on Leather Armor(http://www.colorschemer.com/online.html)
-    
-
-**Custom Potions**
-
-    potion:<potion type>,<duration>,<amplifier>
-    
-
-**Attributes**
-
-Attributes are something that was added in Minecraft 1.10. It allows you to add/replace/multiply-percent different modifiers to different items based on where the item is.
-* [Attribute Types](http://bimmr.github.io/BimmCore/me/bimmr/bimmcore/items/attributes/AttributeType.html)
-* [Slots](http://bimmr.github.io/BimmCore/me/bimmr/bimmcore/items/attributes/Slot.html)
-* Value <- Number value
-* [Operations](http://bimmr.github.io/BimmCore/me/bimmr/bimmcore/items/attributes/Operation.html)
-
-`attribute:<Attribute Type>,<Slot>,<Value>,<Operation>`
-    
-
-**Misc**
-
-    splash:true       <--- (No Longer Supported since McInfected 1.3.2)
-    glow:true         <--- Will make the item glow without any enchantments
-
-
-**CrackShot**
-
-You would probably want to check out CrackShot's wiki on how to make its items work for other plugins: https://github.com/Shampaggon/CrackShot/wiki/Frequently-Asked-Questions#flexibility
-
-    gun:<Gun name>
-
-### Potions
-If you don't know the exact potion name or the exact potion id, make sure to check out <http://minecraft.gamepedia.com/Status_effect#List_of_effects> for all the potion effects in Minecraft.
-
-**Potion**
-
-    type:<Potion Name or ID>
-    id:<Potion Name or ID>
-    potion:<Potion Name or ID>
-
-    
-**Duration**   
-   
-    duration:<duration>
-    time:<duration>
-    length:<duration>
-
-
-**Power**
-
-    amplifier:<power>
-    strength:<power>
-    power:<power>
+Here are all the different parameters you can use
+item:TYPE | gun:GUNNAME
+amount:AMOUNT
+data:DAMAGE
+name:NAME
+lore:LORE
+enchantment:ENCHANTMENT,VALUE
+flag:FLAG
+display:DISPLAY
+attribute:ATTRIBUTE,SLOT,VALUE,OPERATION
+potion:POTION,[DURATION|EXTENDED],[STRENGTH|UPGRADED]
+leather-colour:RRR,GGG,BBB
+book-author:BOOK_AUTHOR
+book-title:BOOK_TITLE
+book-page:BOOK_PAGE
+banner:PATTERN,COLOR
+firework:FIREWORK,TRAIL,FLICKER
+firework-color:RRR,GGG,BBB
+firework-fade-color:RRR,GGG,BBB
+owner:[OWNER|UUID|URL]
+stored-enchantment:STORED_ENCHANTMENT,VALUE
+tropical-fish:COLOR,PATTERN,PATTERN_COLOR
+unbreakable
+glow
